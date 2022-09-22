@@ -1,0 +1,8 @@
+Welcome to the OHANA wiki!
+
+Many individuals with accessibility issues such as seniors and people with disabilities have difficulties undertaking their daily errands, chores and tasks. Whether they are physical, mental, or societal barriers they face when it comes to doing these tasks, many of these individuals have to rely on others to complete these tasks. The people they rely on range from family members to care aids to strangers. These individuals begin to feel guilty or like a burden. Ohana is meant to create a network for these people so that they can reach out to multiple individuals who can help them achieve their daily tasks and errands. Ohana attempts to create a community for these people to rely on and be supported and not have to feel guilty or like a burden to their community. 
+
+Figjam Link: https://www.figma.com/file/XIV2QnEzaQikG3cJtA2SLH/App-Ideas?node-id=0%3A1
+(This includes our research, inspiration, and brainstorming)
+Figma Link: https://www.figma.com/file/Wpw2fp7ZoJpqQT0UJdspfu/Ohana-Styleguide-%26-Design 
+(This link Includes our beginning stages of design. Such as our: logo, colour palette, typography, inspiration, etc)
