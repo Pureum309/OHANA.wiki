@@ -10,3 +10,5 @@ Figma Link: https://www.figma.com/file/Wpw2fp7ZoJpqQT0UJdspfu/Ohana-Styleguide-%
 (This link Includes our beginning stages of design. Such as our: logo, colour palette, typography, inspiration, etc)
 Timeline: https://www.figma.com/file/uq3WNAWRhcTfX0ZQZd8Bqv/Timeline?node-id=0%3A1
 Trello: https://trello.com/b/IWVvggTU/et-project
+Moodboard: https://www.figma.com/file/SBUAhQ0UpE45z7QPcMW66z/Moodboard?node-id=0%3A1
+Lo-Fi: https://www.figma.com/file/8t1SfQdDPH0kIf8s0xTbn6/Avocado-Mobile-Wireframe-Kit?node-id=128%3A486
