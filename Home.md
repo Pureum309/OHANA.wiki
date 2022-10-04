@@ -8,3 +8,5 @@ Figjam Link: https://www.figma.com/file/XIV2QnEzaQikG3cJtA2SLH/App-Ideas?node-id
 (This includes our research, inspiration, and brainstorming)
 Figma Link: https://www.figma.com/file/Wpw2fp7ZoJpqQT0UJdspfu/Ohana-Styleguide-%26-Design 
 (This link Includes our beginning stages of design. Such as our: logo, colour palette, typography, inspiration, etc)
+Timeline: https://www.figma.com/file/uq3WNAWRhcTfX0ZQZd8Bqv/Timeline?node-id=0%3A1
+Trello: https://trello.com/b/IWVvggTU/et-project
