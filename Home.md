@@ -4,9 +4,9 @@ Ohana is an app that creates a network for people with accessibility issues so t
 
 Many individuals with accessibility issues such as seniors and people with disabilities have difficulties undertaking their daily errands, chores and tasks. Whether they are physical, mental, or societal barriers they face when it comes to doing these tasks, many of these individuals have to rely on others to complete these tasks. The people they rely on range from family members to care aids to strangers. These individuals begin to feel guilty or like a burden for reaching out to the same few people for help. 
 
-Figjam Link: https://www.figma.com/file/XIV2QnEzaQikG3cJtA2SLH/App-Ideas?node-id=0%3A1
+* Figjam Link: https://www.figma.com/file/XIV2QnEzaQikG3cJtA2SLH/App-Ideas?node-id=0%3A1
 (This includes our research, inspiration, and brainstorming)
-Timeline: https://www.figma.com/file/uq3WNAWRhcTfX0ZQZd8Bqv/Timeline?node-id=0%3A1
-Trello: https://trello.com/b/IWVvggTU/et-project
-Moodboard: https://www.figma.com/file/SBUAhQ0UpE45z7QPcMW66z/Moodboard?node-id=0%3A1 (This link Includes our beginning stages of design. Such as our: logo, colour palette, typography, inspiration, etc)
-Lo-Fi: https://www.figma.com/file/8t1SfQdDPH0kIf8s0xTbn6/Avocado-Mobile-Wireframe-Kit?node-id=128%3A486
+* Timeline: https://www.figma.com/file/uq3WNAWRhcTfX0ZQZd8Bqv/Timeline?node-id=0%3A1
+* Trello: https://trello.com/b/IWVvggTU/et-project
+* Moodboard: https://www.figma.com/file/SBUAhQ0UpE45z7QPcMW66z/Moodboard?node-id=0%3A1 (This link Includes our beginning stages of design. Such as our: logo, colour palette, typography, inspiration, etc)
+* Prototype / Style Guide: https://www.figma.com/file/8t1SfQdDPH0kIf8s0xTbn6/Avocado-Mobile-Wireframe-Kit?node-id=128%3A486
