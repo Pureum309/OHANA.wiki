@@ -1,4 +1,5 @@
-Welcome to the OHANA wiki!
+Welcome to the OHANA wiki! ![logo](https://user-images.githubusercontent.com/91505146/197895198-c973347d-06e5-4c32-8825-6952d556ce69.png)
+
 
 Ohana is an app that creates a network for people with accessibility issues so that they can reach out to multiple individuals who can help them achieve their daily tasks and errands. Ohana attempts to create a community for these people to rely on and be supported and not have to feel guilty or like a burden to their community. 
 
@@ -10,3 +11,4 @@ Many individuals with accessibility issues such as seniors and people with disab
 * Moodboard: https://www.figma.com/file/SBUAhQ0UpE45z7QPcMW66z/Moodboard?node-id=0%3A1 (This link Includes our beginning stages of design. Such as our: logo, colour palette, typography, inspiration, etc)
 * Prototype / Style Guide: https://www.figma.com/file/8t1SfQdDPH0kIf8s0xTbn6/Avocado-Mobile-Wireframe-Kit?node-id=128%3A486
 * RoadMap: https://www.figma.com/file/3LTpLLTwZsZosXJ3HOK73U/Presentation?node-id=1%3A2
+
