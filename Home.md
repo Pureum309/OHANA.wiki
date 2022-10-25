@@ -1,4 +1,7 @@
-Welcome to the OHANA wiki! ![logo](https://user-images.githubusercontent.com/91505146/197895198-c973347d-06e5-4c32-8825-6952d556ce69.png)
+Welcome to the OHANA wiki!
+
+
+ ![logo](https://user-images.githubusercontent.com/91505146/197895198-c973347d-06e5-4c32-8825-6952d556ce69.png)
 
 
 Ohana is an app that creates a network for people with accessibility issues so that they can reach out to multiple individuals who can help them achieve their daily tasks and errands. Ohana attempts to create a community for these people to rely on and be supported and not have to feel guilty or like a burden to their community. 
